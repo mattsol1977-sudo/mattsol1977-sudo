@@ -9,7 +9,8 @@ I bring 25+ years of experience in visual communication, brand design and digita
 | --- | --- | --- |
 | Kooltronic 70th Anniversary | Corporate storytelling, responsive web design and visual identity | [Website preview](https://kooltronic-70-preview.pages.dev/) |
 | Kooltronic Mobile App | Mobile UI/UX, interactive tools and product experience prototype | [Interactive preview](https://kooltronic-mobile-phone-preview-20261114.tigereye1977.chatgpt.site/) |
-| EigenPoint Capital | Financial dashboard concept, data visualization and digital product design | Case study overview |
+| EigenPoint Capital | Financial dashboard concept, market radar and data visualization | [Website preview](https://eigenpoint-manual-preview.pages.dev/) |
+| ARRHYVA | Responsive website design, visual identity and digital experience | Preview pending |
 | VIORAPEAK | Brand identity, packaging and e-commerce design | [Website](https://viorapeak.com/) |
 
 ## Core capabilities
