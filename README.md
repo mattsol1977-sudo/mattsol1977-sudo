@@ -1,16 +1,23 @@
-## Hi there 👋
+# Matt Soliman
+### Senior Multidisciplinary Designer | Brand, UI/UX & Creative Technology
 
-<!--
-**mattsol1977-sudo/mattsol1977-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I bring 25+ years of experience in visual communication, brand design and digital experiences. My work connects strategic design, technical storytelling and interactive product concepts.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Focus | Explore |
+| --- | --- | --- |
+| Kooltronic 70th Anniversary | Corporate storytelling, responsive web design and visual identity | [Website preview](https://kooltronic-70-preview.pages.dev/) |
+| Kooltronic Mobile App | Mobile UI/UX, interactive tools and product experience prototype | [Interactive preview](https://kooltronic-mobile-phone-preview-20261114.tigereye1977.chatgpt.site/) |
+| EigenPoint Capital | Financial dashboard concept, data visualization and digital product design | Case study overview |
+| VIORAPEAK | Brand identity, packaging and e-commerce design | [Website](https://viorapeak.com/) |
+
+## Core capabilities
+
+Brand strategy & visual identity · UI/UX · Web design · Digital product prototyping · Motion graphics · Technical visualization · Print & digital campaigns
+
+## Explore more
+
+[Visual design portfolio on Flickr](https://www.flickr.com/photos/medhatsoliman/) · [LinkedIn](https://www.linkedin.com/in/matt-s-9a1b131bb/)
+
+*This is a showcase of selected work. Underlying project source code remains private.*
